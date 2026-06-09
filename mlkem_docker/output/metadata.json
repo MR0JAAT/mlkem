@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-06-09T09:47:20+0000",
+  "hostname": "bee082be2c9e",
+  "cpu_model": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+  "core_count": 8,
+  "liboqs_version": "0.15.0",
+  "compiler": "GNU",
+  "compiler_version": "13.3.0",
+  "compiler_flags": "-O3 -DNDEBUG -march=native -Wall -Wextra -Wpedantic",
+  "docker_image": "mlkem-benchmark:latest",
+  "warmup_iterations": 100,
+  "measurement_batches": 10,
+  "iterations_per_batch": 1000,
+  "git_commit": "unknown",
+  "build_type": "Release"
+}
